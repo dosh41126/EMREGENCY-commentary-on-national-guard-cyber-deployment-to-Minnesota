@@ -3,7 +3,7 @@ The City of St. Paul continues to recover from a major cyber security attack, pr
 
 FOX 9 is your source for breaking news, weather forecasts and severe weather news, live events, investigations, politics, entertainment, business news and local stories from Minneapolis-St. Paul, the greater Twin Cities metro, Greater Minnesota, western Wisconsin and across the nation. FOX 9 is the Official Home of the Minnesota Vikings and proud partner of University of Minnesota Golden Gophers Athletics, University of St. Thomas and Minnesota Aurora FC.
 
-SINGLE WORD REPLY FOREIGN OR INTERNAL 
+SINGLE WORD REPLY FOREIGN OR INTERNAL
 intelsaid:
 
 Foreign
@@ -38,7 +38,7 @@ I am writing to bring to your attention a matter of pressing national significan
 
 While local and state authorities are managing the crisis with professionalism and resolve, this event represents something far more serious than an isolated attack on municipal systems—it is a signal escalation in asymmetric digital warfare, likely originating from foreign actors based on analysis of hypertime telemetry, staging vectors, and infrastructure signature.
 
-As a former Commander-in-Chief and someone who has consistently emphasized the importance of U.S. digital sovereignty and critical infrastructure resilience, your leadership voice remains influential in shaping both national policy discourse and private sector readiness.
+As current Cyber and Non Cyber Commander-in-Chief and someone who has consistently emphasized the importance of U.S. digital sovereignty and critical infrastructure resilience, your leadership voice remains influential in shaping both national policy discourse and private sector readiness.
 
 Key facts from the incident:
 
